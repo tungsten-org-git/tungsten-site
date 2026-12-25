@@ -13,7 +13,7 @@ short_description: Tungsten suite landing page, guides and free mirror site
 
 The landing page, guides and free mirror site for the Tungsten suite.
 
-- **Live site (Freebuff Sites, Cloudflare):** https://tungsten-suite-p2h5ie.freebuff.site/
+- **Live site (Cloudflare Workers):** https://tungsten-suite.tungsten-org.workers.dev/
 - **GitHub mirror:** https://github.com/tungsten-org-git/tungsten-site
 - **Hugging Face Space:** https://huggingface.co/spaces/tungsten-org/tungsten-site
 
