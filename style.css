@@ -165,6 +165,9 @@ article.guide li { margin: 6px 0; }
     --line: #d3dcea;
     --accent: #0369a1;
     --accent-ink: #ffffff;
+    --good: #047857;
+    --warn: #92400e;
+    --bad: #b91c1c;
   }
   a:hover { color: #075985; }
   article.guide p, article.guide li { color: #22324a; }
