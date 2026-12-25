@@ -1,19 +1,216 @@
-<!doctype html>
-<html>
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<title>My static Space</title>
-		<link rel="stylesheet" href="style.css" />
-	</head>
-	<body>
-		<div class="card">
-			<h1>Welcome to your static Space!</h1>
-			<p>You can modify this app directly by editing <i>index.html</i> in the Files and versions tab.</p>
-			<p>
-				Also don't forget to check the
-				<a href="https://huggingface.co/docs/hub/spaces" target="_blank">Spaces documentation</a>.
-			</p>
-		</div>
-	</body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tungsten — free, open-source browser tools (no accounts)</title>
+  <meta name="description" content="Tungsten is a suite of fast, open-source browser tools: a no-wallet token risk scanner, an offline Markdown editor, a graphing calculator and offline Russian and Polish courses." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Tungsten" />
+  <meta property="og:title" content="Tungsten — fast, open-source browser tools" />
+  <meta property="og:description" content="Token risk scanner, offline Markdown editor, graphing calculator and Russian and Polish courses. No accounts. Open source under MIT." />
+  <meta property="og:url" content="https://tungsten-suite-p2h5ie.freebuff.site/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@TungstenFern" />
+  <meta name="twitter:title" content="Tungsten — fast, open-source browser tools" />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="./">Tungsten<span>.</span></a>
+      <nav class="top-links" aria-label="Page links">
+        <a href="#tools">Tools</a>
+        <a href="#backup">Backup</a>
+        <a href="#guides">Guides</a>
+        <a href="https://github.com/tungsten-org-git" rel="noopener">GitHub</a>
+        <a href="https://huggingface.co/tungsten-org" rel="noopener">Hugging Face</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <p class="eyebrow">Open source · MIT · No accounts</p>
+      <h1>Fast browser tools that load in milliseconds.</h1>
+      <p class="lead">One site for the whole Tungsten suite. Every tool runs in your browser. No sign-up, no wallet connection, no cookies. Pick a tool and use it now.</p>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="/xray/">Open Tungsten X-Ray</a>
+        <a class="btn" href="/write/">Open Tungsten Write</a>
+        <a class="btn" href="#backup">Backup my progress</a>
+      </div>
+    </div>
+
+    <section id="tools">
+      <h2>All tools</h2>
+      <p class="sub">Every app on this site keeps its data in this browser. The same apps also run on Hugging Face Spaces.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Tungsten X-Ray <span class="tag tag--live">Live</span></h3>
+          <p>Paste a token contract and get a plain-English SAFE, CAUTION or DANGER verdict. Also decodes Bitcoin, EVM, Tron, Solana and Monero transactions and looks up wallets. No wallet connection. Verdicts are heuristics, not security audits. 10 free token scans per day with public RPCs, then add your own RPC (BYOK) or join the Pro waitlist.</p>
+          <div class="card-actions">
+            <a class="btn btn--primary" href="/xray/">Open</a>
+            <a class="btn" href="/downloads/tungsten-xray.html" download>Offline HTML</a>
+            <a class="btn" href="https://github.com/tungsten-org-git/tungsten-xray" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Tungsten Write <span class="tag tag--live">Live</span></h3>
+          <p>Distraction-free Markdown editor with live preview, instant local autosave, document sidebar and focus mode. Exports to Markdown, HTML, print-ready PDF (browser print dialog) and a lightweight DOCX. No backend, no network calls for editing.</p>
+          <div class="card-actions">
+            <a class="btn btn--primary" href="/write/">Open</a>
+            <a class="btn" href="/write/?mode=focus">Focus mode</a>
+            <a class="btn" href="/downloads/tungsten-write.html" download>Offline HTML</a>
+            <a class="btn" href="https://github.com/tungsten-org-git/tungsten-write" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Tungsten Calc <span class="tag tag--live">Live</span></h3>
+          <p>Calculator with Standard, Scientific, Graphing, Programmer, Date and Converter modes, 32-digit decimal math, 3D plots and 13 converters. Zero runtime CDN dependencies. Live prices are optional data fetches; cached prices keep it working offline.</p>
+          <div class="card-actions">
+            <a class="btn btn--primary" href="/calc/">Open</a>
+            <a class="btn" href="/calc/?mode=lite">Lite mode</a>
+            <a class="btn" href="/downloads/tungsten-calc.html" download>Offline HTML</a>
+            <a class="btn" href="https://github.com/tungsten-org-git/tungsten-calc" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Tungsten Calc Lite <span class="tag tag--live">Live</span></h3>
+          <p>Compact entry to Tungsten Calc. Lite mode is a URL parameter (<code>?mode=lite</code>), not a separate codebase. Open it for a single-pane calculator.</p>
+          <div class="card-actions">
+            <a class="btn" href="/calc/?mode=lite">Open lite mode</a>
+            <a class="btn" href="https://github.com/tungsten-org-git/tungsten-calc-lite" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>OpenPolyglot <span class="tag tag--live">Live</span></h3>
+          <p>Offline-first Russian and Polish courses from A1 to C2 with lessons, exercises, spaced-repetition flashcards, five skill trainers, grammar guides and a comparative dictionary. Audio uses the browser's speech voices. A1–C2 means structured courses and drills, not a replacement for a teacher.</p>
+          <div class="card-actions">
+            <a class="btn btn--primary" href="/openpolyglot/">Open</a>
+            <a class="btn" href="/downloads/openpolyglot.html" download>Offline HTML</a>
+            <a class="btn" href="https://github.com/tungsten-org-git/openpolyglot" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>OpenPolyglot Lite <span class="tag tag--live">Live</span></h3>
+          <p>The whole OpenPolyglot course in one self-contained HTML file. No install. Works offline from <code>file://</code>. Same lessons and same backup format.</p>
+          <div class="card-actions">
+            <a class="btn" href="/downloads/openpolyglot.html" download>Download HTML</a>
+            <a class="btn" href="https://github.com/tungsten-org-git/openpolyglot-lite" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Tungsten Shell <span class="tag tag--live">Live</span></h3>
+          <p>Shared template for the suite: design tokens, 48px top bar, offline status pill and the single JSON backup contract. Also holds the shared build script for the single-file HTML builds.</p>
+          <div class="card-actions">
+            <a class="btn" href="https://github.com/tungsten-org-git/tungsten-shell" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Tungsten Grid <span class="tag tag--soon">Planned</span></h3>
+          <p>Lightweight browser spreadsheets without cloud lag. Not yet published.</p>
+        </article>
+        <article class="card">
+          <h3>Tungsten Voxel <span class="tag tag--soon">Planned</span></h3>
+          <p>Instant-loading 3D WebGL/WebGPU voxel sandbox. Not yet published.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="backup">
+      <h2>Keep a backup</h2>
+      <p class="sub">Your documents, history, scans and lesson progress live in this browser's localStorage. Clearing browser data erases them. Each app has <strong>Settings → Backup &amp; reset</strong> to export and import its own JSON file. Because every app on this site shares one origin, you can also save all apps on this site in one file below.</p>
+      <div class="backup-box">
+        <button type="button" class="btn btn--primary" id="exportAll">Export all apps</button>
+        <label class="btn" for="importAll">Import backup file</label>
+        <input id="importAll" type="file" accept="application/json,.json" hidden />
+        <p class="status" id="backupStatus" role="status" aria-live="polite">One file holds the saved data of every Tungsten app used on this site. Other devices and other sites (for example the Hugging Face copies) keep their own data, so export there too.</p>
+      </div>
+      <ul class="notes">
+        <li>Single-file HTML builds run from your computer and keep their own data. Back them up inside the app.</li>
+        <li>Clearing site data, using private mode or a new browser starts fresh. Import a backup to restore progress.</li>
+        <li>No account exists, so nobody can recover your data for you.</li>
+      </ul>
+    </section>
+
+    <section id="guides">
+      <h2>Guides</h2>
+      <p class="sub">Short, practical guides that end with the right tool.</p>
+      <div class="guide-list">
+        <a href="/guides/honeypot-checker">Honeypot checker for tokens<small>How to spot a token that lets you buy but blocks selling.</small></a>
+        <a href="/guides/token-scanner-without-wallet">Scan a token without a wallet connection<small>What a client-side scan can and cannot see.</small></a>
+        <a href="/guides/offline-markdown-editor">Offline Markdown editor<small>Write and export from any computer without an account.</small></a>
+        <a href="/guides/russian-a1-c2-course">Russian A1–C2 course<small>What the levels mean and how to study with spaced repetition.</small></a>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy</h2>
+      <p class="sub">No cookies, no ads, no accounts and no personal data. We count page opens and scans with one anonymous counter (app name and event type only, no IDs, IP addresses are not stored). Offline single-file builds send nothing.</p>
+      <ul class="notes">
+        <li>X-Ray asks public blockchain nodes for on-chain data. The optional Pro waitlist form sends your handle or email through Web3Forms.</li>
+        <li>All other apps work offline. The anonymous count is skipped when you are offline.</li>
+        <li>Code is open source under the MIT license on <a href="https://github.com/tungsten-org-git" rel="noopener">GitHub</a> and mirrored on <a href="https://huggingface.co/tungsten-org" rel="noopener">Hugging Face</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      Built by <strong>Tungsten Fern</strong> · X: <a href="https://x.com/TungstenFern" rel="noopener">@TungstenFern</a> · contact: <a href="mailto:contact.enforced387@passinbox.com">contact.enforced387@passinbox.com</a> · MIT License
+    </footer>
+  </div>
+
+  <script>
+    // Suite-wide backup: all apps on this origin share one localStorage, so one
+    // file can hold every Tungsten key. Raw string values, shared envelope shape.
+    (function () {
+      var PREFIXES = ['xray:', 'xray.', 'xray-', 'write.', 'tungsten-write', 'calc.', 'openpolyglot.'];
+      var statusEl = document.getElementById('backupStatus');
+      function status(text) { if (statusEl) statusEl.textContent = text; }
+      function known(key) { return PREFIXES.some(function (p) { return key.indexOf(p) === 0; }); }
+      function collect() {
+        var saved = {};
+        try {
+          for (var i = 0; i < localStorage.length; i += 1) {
+            var key = localStorage.key(i);
+            if (known(key)) saved[key] = localStorage.getItem(key);
+          }
+        } catch (error) { /* storage blocked */ }
+        return saved;
+      }
+      document.getElementById('exportAll')?.addEventListener('click', function () {
+        var state = collect();
+        var count = Object.keys(state).length;
+        var body = JSON.stringify({ app: 'tungsten-suite', version: 1, state: state }, null, 2);
+        var blob = new Blob([body], { type: 'application/json;charset=utf-8' });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'tungsten-suite-backup-' + new Date().toISOString().slice(0, 10) + '.json';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+        status(count ? 'Saved ' + count + ' data entries to one backup file.' : 'No Tungsten data is saved on this site yet.');
+      });
+      document.getElementById('importAll')?.addEventListener('change', function (event) {
+        var file = event.target.files && event.target.files[0];
+        if (!file) return;
+        file.text().then(function (text) {
+          var data;
+          try { data = JSON.parse(text); } catch (error) { throw new Error('That file is not valid JSON.'); }
+          if (!data || data.app !== 'tungsten-suite' || data.version !== 1 || typeof data.state !== 'object' || data.state === null) {
+            throw new Error('That file is not a Tungsten suite backup.');
+          }
+          var entries = Object.keys(data.state).filter(known);
+          if (!window.confirm('Restore ' + entries.length + ' data entries? This replaces saved data for the apps on this site.')) return;
+          entries.forEach(function (key) {
+            if (typeof data.state[key] === 'string') localStorage.setItem(key, data.state[key]);
+          });
+          status('Restored ' + entries.length + ' data entries. Open an app to see your progress.');
+        }).catch(function (error) {
+          status(error && error.message ? error.message : 'Could not read that file.');
+        }).finally(function () { event.target.value = ''; });
+      });
+    })();
+  </script>
+</body>
 </html>

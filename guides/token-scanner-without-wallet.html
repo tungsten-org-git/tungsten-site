@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Scan a token without a wallet connection — what client-side scanning can see</title>
+  <meta name="description" content="How a browser-only token scanner works without a wallet connection, what data it reads from public RPCs, and what it cannot know." />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Scan a token without a wallet connection" />
+  <meta property="og:description" content="How a browser-only token scanner works without a wallet connection and what it cannot see." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@TungstenFern" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="../">Tungsten<span>.</span></a>
+      <nav class="top-links" aria-label="Page links">
+        <a href="../#tools">Tools</a>
+        <a href="../#backup">Backup</a>
+        <a href="../#guides">Guides</a>
+      </nav>
+    </header>
+    <article class="guide">
+      <h1>Scan a token without a wallet connection</h1>
+      <p>Many token checkers ask you to connect a wallet first. A scan of public on-chain data does not need that. A client-side scanner reads the contract from public blockchain nodes in your own browser. The token contract address is the only input.</p>
+
+      <h2>What a scan reads</h2>
+      <ul>
+        <li>Token details: name, symbol, decimals and total supply.</li>
+        <li>Owner and contract powers: who can mint, pause, change fees or blacklist an address.</li>
+        <li>Contract code: proxy status and whether the source is verified.</li>
+        <li>Holders and liquidity: the largest holders and the main trading pool.</li>
+        <li>Trade simulation: a test buy and sell to estimate taxes and check for a sell block.</li>
+      </ul>
+
+      <h2>What a scan cannot know</h2>
+      <ul>
+        <li>Your intent or your wallet. The tool never asks for a seed phrase, a private key or a signature.</li>
+        <li>The future. An owner can change a contract, pull liquidity or open a new trap after the scan.</li>
+        <li>Off-chain promises: teams, roadmaps, social claims or who is behind a token.</li>
+      </ul>
+
+      <h2>Try it</h2>
+      <p>Open <a href="https://tungsten-suite-p2h5ie.freebuff.site/xray/">Tungsten X-Ray</a>, paste a contract address and press <em>Scan token</em>. The verdict is a heuristic risk signal from on-chain data and simulation. It is <strong>not a security audit</strong>.</p>
+      <p class="callout">Free scans: 10 per day with hosted public RPCs. Add your own RPC in Settings for unlimited scans. Deep probes are part of Pro.</p>
+      <p>X-Ray also decodes transactions and looks up wallets on Bitcoin, Ethereum, Base, BSC, Tron, Solana and Monero. The code is open source under MIT.</p>
+      <p><a class="btn btn--primary" href="https://tungsten-suite-p2h5ie.freebuff.site/xray/">Open Tungsten X-Ray</a></p>
+    </article>
+    <footer>Built by <strong>Tungsten Fern</strong> · X: <a href="https://x.com/TungstenFern" rel="noopener">@TungstenFern</a> · <a href="https://github.com/tungsten-org-git/tungsten-site" rel="noopener">Source</a> · MIT License</footer>
+  </div>
+</body>
+</html>

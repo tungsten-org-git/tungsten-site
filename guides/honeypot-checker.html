@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Honeypot checker for tokens — how to spot a token that blocks selling</title>
+  <meta name="description" content="What a token honeypot is, how to check for one from public on-chain data without a wallet connection, and what the verdict can and cannot prove." />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Honeypot checker for tokens" />
+  <meta property="og:description" content="What a token honeypot is and how to check for one from public on-chain data, without connecting a wallet." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@TungstenFern" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="../">Tungsten<span>.</span></a>
+      <nav class="top-links" aria-label="Page links">
+        <a href="../#tools">Tools</a>
+        <a href="../#backup">Backup</a>
+        <a href="../#guides">Guides</a>
+      </nav>
+    </header>
+    <article class="guide">
+      <h1>Honeypot checker for tokens</h1>
+      <p>A honeypot token lets you buy but stops you from selling, or makes selling cost more than the position is worth. The trap usually sits in the contract: a hidden transfer fee, a blacklist, an owner-only sell switch or a trade limit. You cannot see it by reading the token name or looking at the price chart.</p>
+
+      <h2>How to check without a wallet</h2>
+      <ol>
+        <li>Copy the token contract address from the explorer or the project page. Do not use a ticker; many tokens share the same symbol.</li>
+        <li>Open <a href="https://tungsten-suite-p2h5ie.freebuff.site/xray/">Tungsten X-Ray</a>. Paste the address and pick the chain: Ethereum, Base or BNB Smart Chain.</li>
+        <li>Read the verdict, buy tax, sell tax and the transfer test result. A high sell tax or a failed sell test is a strong warning sign.</li>
+        <li>Open the contract powers and ownership rows. An active owner who can change fees, pause trading or blacklist addresses adds risk.</li>
+      </ol>
+      <p>X-Ray runs the scan in your browser with public RPCs and simulates the trade. It never asks you to connect a wallet or sign a transaction.</p>
+
+      <h2>What the verdict means</h2>
+      <p>SAFE, CAUTION and DANGER are heuristic verdicts built from public on-chain data and trade simulation. They are <strong>not security audits</strong>. A SAFE verdict does not promise that a token is safe. A contract can change later, liquidity can be pulled, and a simulation can miss a sell block that only triggers for some buyers.</p>
+      <p class="callout">Use the verdict as one signal before you trade, not the only one. Check liquidity, holders and who controls the contract.</p>
+
+      <h2>Limits</h2>
+      <p>Free scans use hosted public RPCs and include 10 token scans per day (local time). The count resets daily. After the cap, add your own RPC endpoint in Settings for unlimited scans, or join the Pro waitlist. Deep probes stay part of Pro.</p>
+      <p><a class="btn btn--primary" href="https://tungsten-suite-p2h5ie.freebuff.site/xray/">Check a token now</a></p>
+    </article>
+    <footer>Built by <strong>Tungsten Fern</strong> · X: <a href="https://x.com/TungstenFern" rel="noopener">@TungstenFern</a> · <a href="https://github.com/tungsten-org-git/tungsten-site" rel="noopener">Source</a> · MIT License</footer>
+  </div>
+</body>
+</html>
